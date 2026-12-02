@@ -3,37 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Web Project</title> <!--title :D-->
-    <link rel="icon" type="image/png" href="./Cuby.png">
-    <link rel="stylesheet" href="styalized.css"> <!--StyalizedCss-->
+    <title>Doceria & Mel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./Assets/cake.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
-        <p class="logo1">CUBE</p>
-        <span class="logo2">VERSE</span>
-    </header>
+        <div id="NavBar">
+            <h2 id="NavTitle">Doceria Mel & Cia</h2>
+            <div id="NavSections">
+                <nav>
+                    <ul class="links">
+                        <li class="lista">
+                            <a href="" class="link">Cardápio</a>
+                        </li>
 
-    <main>
-        <section class="LandingSection">
-            <p class="Subtitle1">EXEMPLO DIDATICO</p>
-            <h1 class="Title">Monte seu avatar</h1>
-            <h1 class="Title">e explore mundos em blocos</h1>
-            <p class="Subtitle2">Página de exemplo criada só com HTML e CSS puro - sem
-                imagens, sem ícones, só cores, textos e caixas.
-            </p>
-        </section>
-        <section class="LandingDoors">
-            <div class="Box1">
-                <h3 class="BoxSB">Criar</h3>
+                        <li class="lista">
+                            <a href="" class="link">Encomenda</a>
+                        </li>
+
+                        <li class="lista">
+                            <a href="" class="link">Contato</a>
+                        </li>
+                    </ul>
+                </nav>
             </div>
-            <div class="Box2">
-                <h3 class="BoxSB">Jogar</h3>
+        </div>
+    </header>
+    <main id="MainSection1">
+        <h1 id="MainTitle">Bolos Caseiros feitos com carinho</h1>
+        <h3 class="Subtitle" id="SubtitleConfig">Encomende seu bolo para aniversários, cafés da tarde e momentos especiais.</h3>
+        <button id="RequestButton">Fazer Encomenda</button>
+    </main>
+    <main id="RequestSection">
+        <h1 id="RequestTitle">Cardápio</h1>
+        <div id="RequestDiv">
+            <div class="CakeTemplates">
+                <h2 class="CakeTitle">Bolo de Cenoura com Cobertura de Chocolate</h2>
+                <p class="Subtitles">Massa Fofinha com cobertura de chocolate</p>
+                <h2 class="CakePrice">R$ 45, 00</h2>
             </div>
-            <div class="Box3">
-                <h3 class="BoxSB">Compartilhar</h3>
+                <div class="CakeTemplates">
+                <h2 class="CakeTitle">Bolo de Morango com Chantily</h2>
+                <p class="Subtitles">Recheio de morangos com Chantily</p>
+                <h2 class="CakePrice">R$ 60, 00</h2>
             </div>
-        </section>
+                <div class="CakeTemplates">
+                <h2 class="CakeTitle">Bolo de Brigadeiro</h2>
+                <p class="Subtitles">Massa de chocolate com recheio de brigadeiro</p>
+                <h2 class="CakePrice">R$ 55, 00</h2>
+            </div>
+        </div>
     </main>
 </body>
-</html>
+</html> 

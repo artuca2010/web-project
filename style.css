@@ -1,0 +1,146 @@
+* {
+font-family: "Roboto", sans-serif;
+margin: 0px;
+padding: 0px;
+}
+
+body {
+    background-color: rgb(255, 242, 226);
+    margin: 0%;
+    padding: 0%;
+    margin-left: 0%;
+    margin-right: 0%;
+}
+
+.Subtitles {
+    color: black;
+}
+
+/* --/- NavBar Content --/- */
+#NavBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(252, 147, 165);
+    padding: 20px 40px;
+}
+
+#NavTitle {
+    color: white;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.Navegations {
+    background-color: rgb(165, 119, 140);
+    border-radius: 10%;
+    display: flex;
+    justify-content: end;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.lista {
+    list-style: none;
+}
+
+.link{
+    padding: 8px;
+    text-decoration: none;
+    color: white;
+}
+
+.link:hover {
+    color: whitesmoke;
+    background-color: rgb(200, 84, 148);
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-color: white;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+/* -- Main Title --/--*/
+#MainSection1 {
+    height: 12rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 0%;
+    column-gap: 4px
+}
+
+#MainTitle{
+    color: rgb(200, 84, 148);   
+    font-family: sans-serif;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#RequestButton {
+    color: whitesmoke;
+    background-color: rgb(200, 84, 148);
+    border-radius: 8px;
+    font-weight: bold;
+    padding: 8px;
+    text-decoration: none;
+    border-width: 0;
+    color: white;
+    
+}
+
+#RequestButton:hover {
+    background-color: rgb(114, 48, 85);;
+}
+
+/* -- Request Section (Main 2) --/--*/
+#RequestSection {
+    width: 100%;
+    height: 15rem;
+}
+
+
+#RequestTitle {
+    color: rgb(200, 84, 148);
+    font-weight: bolder;
+    margin-left: 20px;
+}
+
+#RequestDiv {
+    display: flex;
+    width: 100%;
+    height: 15rem;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.CakeTemplates{
+    width: 25vw;
+    height: 15vw;
+    border-radius: 10px;
+    background-color: rgb(245, 144, 188);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.CakeTemplates:hover {
+    border: 5px solid rgb(192, 58, 204);
+}
+
+.CakeTitle {
+    color: black; 
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.CakePrice{
+    color: rgb(192, 58, 204);
+    font-family: sans-serif;
+    font-weight: bold;
+}
